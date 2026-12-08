@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MATSURI | Japanese Kitchen — San Francisco, CA</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #131210; color: #f2e7d5; }
+    .font-serif-display { font-family: 'Cormorant Garamond', serif; }
+    .washi-paper {
+      background-color: #f2e7d5;
+      color: #1b1917;
+      background-image: radial-gradient(rgba(27,25,23,0.03) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+    .sumi-dark {
+      background-color: #131210;
+      color: #f2e7d5;
+      background-image: radial-gradient(rgba(242,231,213,0.03) 1px, transparent 0);
+      background-size: 28px 28px;
+    }
+    .vermilion-bg { background-color: #d9421e; color: #fff8f1; }
+    .vermilion-text { color: #d9421e; }
+    .sun-glow {
+      background: radial-gradient(circle at 35% 35%, #f05a28 0%, #d9421e 60%, #b52e12 100%);
+      box-shadow: 0 0 60px rgba(217, 66, 30, 0.35);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#d9421e] selection:text-white">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-[#131210]/90 backdrop-blur-md border-b border-stone-800/70">
+    <div class="max-w-6xl mx-auto px-5 py-4 flex justify-between items-center">
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="leading-none">
+          <div class="flex items-center gap-1.5">
+            <span class="font-serif-display text-2xl font-bold tracking-wide text-[#f2e7d5]">MATSURI</span>
+            <span class="vermilion-bg text-[11px] font-bold px-1.5 py-0.5 rounded-sm">祭</span>
+          </div>
+          <span class="text-[9px] uppercase tracking-[0.28em] text-stone-400 block mt-0.5">Japanese Kitchen</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-[11px] uppercase tracking-[0.2em] text-stone-300 font-medium">
+        <a href="#menu" class="hover:text-[#d9421e] transition">Menu</a>
+        <a href="#story" class="hover:text-[#d9421e] transition">Our Story</a>
+        <a href="#reserve" class="hover:text-[#d9421e] transition">Reservations</a>
+        <a href="#footer" class="border border-stone-700 hover:border-[#d9421e] px-4 py-2 transition">Contact</a>
+      </nav>
+
+      <a href="#reserve" class="md:hidden vermilion-bg text-[11px] uppercase tracking-widest font-semibold px-4 py-2">
+        Book
+      </a>
+    </div>
+  </header>
+
+  <!-- 1. HERO (Layered Sumi Mountains + Vermilion Sun) -->
+  <section class="relative sumi-dark pt-16 md:pt-24 pb-0 overflow-hidden">
+    <div class="max-w-6xl mx-auto px-6 relative z-10 grid md:grid-cols-12 items-center pb-14 md:pb-24">
+      <div class="md:col-span-6">
+        <h1 class="font-serif-display text-5xl sm:text-6xl md:text-7xl font-medium leading-[1.02] text-[#f2e7d5] mb-5">
+          Japanese Dining,<br>Reimagined
+        </h1>
+        <p class="text-[11px] uppercase tracking-[0.24em] text-stone-400 leading-relaxed mb-8">
+          Modern Japanese Cuisine<br>Rooted in Tradition
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#menu" class="vermilion-bg hover:opacity-90 text-[11px] uppercase tracking-[0.18em] font-semibold px-6 py-3 transition">
+            View Menu
+          </a>
+          <a href="#reserve" class="border border-stone-600 hover:border-[#f2e7d5] text-[#f2e7d5] text-[11px] uppercase tracking-[0.18em] font-semibold px-6 py-3 transition">
+            Book a Table
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Art: Vermilion Sun + Paper-Cut Fuji & Lantern Pavilion -->
+      <div class="md:col-span-6 relative mt-10 md:mt-0 flex justify-center items-center min-h-[260px]">
+        <div class="w-56 h-56 sm:w-64 sm:h-64 rounded-full sun-glow relative flex items-center justify-center">
+          <!-- Subtle cloud accents -->
+          <div class="absolute -left-12 top-16 bg-[#f2e7d5]/90 h-5 w-24 rounded-full blur-[0.5px]"></div>
+          <div class="absolute -right-10 top-10 bg-[#f2e7d5]/85 h-4 w-20 rounded-full blur-[0.5px]"></div>
+          <span class="font-serif-display text-7xl text-[#131210]/15 select-none">祭</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Layered Paper-Cut Mountain & Transition to Washi Cream -->
+    <svg viewBox="0 0 1440 160" class="w-full block -mb-1" preserveAspectRatio="none">
+      <path fill="#1e1c19" d="M0,120 L220,48 L430,105 L720,25 L980,95 L1220,38 L1440,95 L1440,160 L0,160 Z"></path>
+      <path fill="#2c2722" d="M0,135 L180,82 L380,128 L640,65 L910,125 L1180,72 L1440,125 L1440,160 L0,160 Z"></path>
+      <path fill="#f2e7d5" d="M0,138 C160,118 280,152 460,130 C640,108 780,148 980,124 C1160,104 1310,138 1440,118 L1440,160 L0,160 Z"></path>
+    </svg>
+  </section>
+
+  <!-- 2. OUR STORY (Warm Washi Paper) -->
+  <section id="story" class="washi-paper py-16 md:py-24 px-6 relative">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-12 items-center">
+      <div class="md:col-span-6">
+        <span class="text-[10px] uppercase tracking-[0.26em] vermilion-text font-semibold">Our Story</span>
+        <h2 class="font-serif-display text-4xl sm:text-5xl font-medium text-[#1b1917] leading-tight mt-2 mb-6">
+          A Modern Take on<br>Japanese Tradition
+        </h2>
+        <p class="text-sm text-stone-700 leading-relaxed max-w-md">
+          Matsuri brings the timeless essence of Japanese cuisine into a modern dining experience. We honor traditional techniques, exceptional ingredients, and the spirit of <em>omotenashi</em> — Japanese hospitality — while crafting bold, contemporary flavors for today.
+        </p>
+      </div>
+
+      <!-- Cloud-Framed Interior Card (Swap with real photo via images/interior.jpg) -->
+      <div class="md:col-span-6">
+        <div class="relative bg-[#e6d7be] border border-[#d6c4a6] rounded-[48px] p-8 shadow-inner overflow-hidden">
+          <div class="absolute -top-6 -right-6 w-28 h-28 rounded-full bg-[#d9421e]/20"></div>
+          <div class="flex items-center justify-between border-b border-[#cbb898] pb-4 mb-5">
+            <span class="text-xs uppercase tracking-[0.2em] font-semibold text-stone-700">Omotenashi • おもてなし</span>
+            <span class="vermilion-bg text-xs px-2.5 py-0.5 rounded-full font-semibold">San Francisco</span>
+          </div>
+          <div class="grid grid-cols-2 gap-4 text-xs text-stone-700">
+            <div class="bg-[#f2e7d5]/80 p-4 rounded-2xl border border-[#d6c4a6]">
+              <p class="font-serif-display text-lg font-bold text-[#1b1917] mb-1">Hinoki Counter</p>
+              <p>Intimate 8-seat chef's counter for seasonal omakase.</p>
+            </div>
+            <div class="bg-[#f2e7d5]/80 p-4 rounded-2xl border border-[#d6c4a6]">
+              <p class="font-serif-display text-lg font-bold text-[#1b1917] mb-1">Tatami Room</p>
+              <p>Warm lantern-lit private room for 10–20 guests.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Transition: Cream to Dark Charcoal -->
+  <div class="washi-paper">
+    <svg viewBox="0 0 1440 90" class="w-full block -mb-1" preserveAspectRatio="none">
+      <path fill="#131210" d="M0,45 C190,85 370,15 580,52 C790,88 990,12 1210,48 C1320,66 1390,42 1440,30 L1440,90 L0,90 Z"></path>
+    </svg>
+  </div>
+
+  <!-- 3. GUEST FAVORITES (Dark Charcoal + Vermilion Sun Cards) -->
+  <section class="sumi-dark py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-14">
+        <span class="text-[10px] uppercase tracking-[0.26em] vermilion-text font-semibold">Menu Highlights</span>
+        <h2 class="font-serif-display text-4xl md:text-5xl font-medium text-[#f2e7d5] mt-2 mb-2">Guest Favorites</h2>
+        <p class="text-[11px] uppercase tracking-[0.22em] text-stone-400">Signature dishes that capture the spirit of Matsuri</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Favorite 1 -->
+        <div class="washi-paper rounded-2xl p-6 flex flex-col justify-between shadow-xl border border-[#d6c4a6]">
+          <div>
+            <div class="h-36 flex items-center justify-center relative mb-4">
+              <div class="w-28 h-28 rounded-full sun-glow flex items-center justify-center">
+                <span class="text-5xl">🍣</span>
+              </div>
+            </div>
+            <div class="flex justify-between items-baseline mb-2">
+              <h3 class="font-serif-display text-2xl font-bold text-[#1b1917]">Matsuri Sushi Selection</h3>
+              <span class="vermilion-text font-semibold text-sm">$28</span>
+            </div>
+            <p class="text-xs text-stone-700 leading-relaxed mb-4">
+              A curated set of seasonal nigiri and maki, featuring the freshest catch of the day.
+            </p>
+          </div>
+          <button onclick="saveDish('Matsuri Sushi Selection ($28)')" class="text-[11px] uppercase tracking-widest font-semibold vermilion-text hover:underline text-left">
+            + Add to Tasting List
+          </button>
+        </div>
+
+        <!-- Favorite 2 -->
+        <div class="washi-paper rounded-2xl p-6 flex flex-col justify-between shadow-xl border border-[#d6c4a6]">
+          <div>
+            <div class="h-36 flex items-center justify-center relative mb-4">
+              <div class="w-28 h-28 rounded-full sun-glow flex items-center justify-center">
+                <span class="text-5xl">🍜</span>
+              </div>
+            </div>
+            <div class="flex justify-between items-baseline mb-2">
+              <h3 class="font-serif-display text-2xl font-bold text-[#1b1917]">Tonkotsu Ramen</h3>
+              <span class="vermilion-text font-semibold text-sm">$18</span>
+            </div>
+            <p class="text-xs text-stone-700 leading-relaxed mb-4">
+              A rich, slow-simmered pork broth with house-made noodles, chashu, and a perfectly marinated egg.
+            </p>
+          </div>
+          <button onclick="saveDish('Tonkotsu Ramen ($18)')" class="text-[11px] uppercase tracking-widest font-semibold vermilion-text hover:underline text-left">
+            + Add to Tasting List
+          </button>
+        </div>
+
+        <!-- Favorite 3 -->
+        <div class="washi-paper rounded-2xl p-6 flex flex-col justify-between shadow-xl border border-[#d6c4a6]">
+          <div>
+            <div class="h-36 flex items-center justify-center relative mb-4">
+              <div class="w-28 h-28 rounded-full sun-glow flex items-center justify-center">
+                <span class="text-5xl">🍢</span>
+              </div>
+            </div>
+            <div class="flex justify-between items-baseline mb-2">
+              <h3 class="font-serif-display text-2xl font-bold text-[#1b1917]">Robata Grill Platter</h3>
+              <span class="vermilion-text font-semibold text-sm">$26</span>
+            </div>
+            <p class="text-xs text-stone-700 leading-relaxed mb-4">
+              A selection of charcoal-grilled skewers, including chicken, beef, and seasonal vegetables.
+            </p>
+          </div>
+          <button onclick="saveDish('Robata Grill Platter ($26)')" class="text-[11px] uppercase tracking-widest font-semibold vermilion-text hover:underline text-left">
+            + Add to Tasting List
+          </button>
+        </div>
+      </div>
+
+      <div class="text-center mt-10">
+        <a href="#menu" class="inline-block vermilion-bg hover:opacity-90 text-[11px] uppercase tracking-[0.2em] font-semibold px-7 py-3 transition">
+          View Full Menu
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wave Transition: Dark to Washi Paper -->
+  <div class="sumi-dark">
+    <svg viewBox="0 0 1440 90" class="w-full block -mb-1" preserveAspectRatio="none">
+      <path fill="#1f1d1a" d="M0,40 Q180,5 360,40 T720,40 T1080,40 T1440,40 L1440,90 L0,90 Z"></path>
+      <path fill="#f2e7d5" d="M0,58 C240,28 480,82 720,52 C960,22 1200,78 1440,48 L1440,90 L0,90 Z"></path>
+    </svg>
+  </div>
+
+  <!-- 4. TESTIMONIAL CAROUSEL (Washi Paper) -->
+  <section class="washi-paper py-20 px-6 text-center">
+    <div class="max-w-2xl mx-auto">
+      <span class="text-[10px] uppercase tracking-[0.26em] vermilion-text font-semibold">At Our Table</span>
+      <h2 class="font-serif-display text-4xl md:text-5xl font-medium text-[#1b1917] mt-2 mb-4">A little Matsuri magic.</h2>
+      <div class="vermilion-text text-sm tracking-widest mb-6">★★★★★</div>
+
+      <blockquote id="quote-text" class="font-serif-display text-2xl sm:text-3xl text-[#1b1917] leading-snug mb-6 min-h-[110px]">
+        “The kind of place where one more plate turns into one more hour. Beautiful food, warm hospitality, and a little magic in every detail.”
+      </blockquote>
+      <p id="quote-author" class="text-[11px] uppercase tracking-[0.24em] text-stone-600 font-semibold mb-6">Hana S.</p>
+
+      <!-- Interactive Carousel Dots -->
+      <div class="flex justify-center gap-2.5">
+        <button onclick="showQuote(0)" class="q-dot w-2.5 h-2.5 rounded-full bg-[#d9421e] transition"></button>
+        <button onclick="showQuote(1)" class="q-dot w-2.5 h-2.5 rounded-full bg-stone-400 hover:bg-stone-600 transition"></button>
+        <button onclick="showQuote(2)" class="q-dot w-2.5 h-2.5 rounded-full bg-stone-400 hover:bg-stone-600 transition"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Transition: Washi Paper to Dark Charcoal -->
+  <div class="washi-paper">
+    <svg viewBox="0 0 1440 80" class="w-full block -mb-1" preserveAspectRatio="none">
+      <path fill="#131210" d="M0,45 L240,18 L480,55 L720,14 L960,52 L1200,22 L1440,48 L1440,80 L0,80 Z"></path>
+    </svg>
+  </div>
+
+  <!-- 5. EXPLORE THE MENU: "A taste of Matsuri." (Dark Charcoal + Vermilion Sun) -->
+  <section id="menu" class="sumi-dark py-20 px-6">
+    <div class="max-w-4xl mx-auto">
+
+      <!-- Heading with Vermilion Sun Behind -->
+      <div class="text-center relative py-10 mb-8">
+        <div class="w-36 h-36 rounded-full sun-glow mx-auto absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 opacity-90"></div>
+        <div class="relative z-10">
+          <span class="text-[10px] uppercase tracking-[0.26em] text-[#f2e7d5] font-semibold">Explore the Menu</span>
+          <h2 class="font-serif-display text-4xl md:text-5xl font-medium text-white mt-1">A taste of Matsuri.</h2>
+        </div>
+      </div>
+
+      <!-- 5 Interactive Menu Tabs -->
+      <div class="flex flex-wrap justify-center gap-2 mb-6" id="menu-tabs">
+        <button onclick="switchMenu('small', this)" class="m-tab px-4 py-2 text-[10px] uppercase tracking-[0.18em] font-semibold bg-[#f2e7d5] text-[#131210] transition">Small Plates</button>
+        <button onclick="switchMenu('sushi', this)" class="m-tab px-4 py-2 text-[10px] uppercase tracking-[0.18em] font-semibold border border-stone-700 text-stone-300 hover:border-[#d9421e] transition">Sushi &amp; Sashimi</button>
+        <button onclick="switchMenu('ramen', this)" class="m-tab px-4 py-2 text-[10px] uppercase tracking-[0.18em] font-semibold border border-stone-700 text-stone-300 hover:border-[#d9421e] transition">Ramen</button>
+        <button onclick="switchMenu('robata', this)" class="m-tab px-4 py-2 text-[10px] uppercase tracking-[0.18em] font-semibold border border-stone-700 text-stone-300 hover:border-[#d9421e] transition">Robata</button>
+        <button onclick="switchMenu('drinks', this)" class="m-tab px-4 py-2 text-[10px] uppercase tracking-[0.18em] font-semibold border border-stone-700 text-stone-300 hover:border-[#d9421e] transition">Desserts &amp; Drinks</button>
+      </div>
+
+      <p id="menu-subtitle" class="text-center font-serif-display italic text-stone-400 text-base mb-8">A few good things to begin with.</p>
+
+      <!-- 2-Column Menu Grid -->
+      <div id="menu-grid" class="grid md:grid-cols-2 gap-x-12 gap-y-6">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Live Tasting Shortlist Bar (Twist!) -->
+      <div id="tasting-bar" class="hidden mt-10 p-5 rounded-2xl bg-[#1c1a17] border border-[#d9421e]/50 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <div class="text-xs text-stone-300">
+          <span class="vermilion-text font-bold uppercase tracking-wider mr-2">Saved for Your Visit:</span>
+          <span id="tasting-list-text"></span>
+        </div>
+        <div class="flex gap-3 shrink-0">
+          <button onclick="clearTasting()" class="text-xs text-stone-400 hover:text-white">Clear</button>
+          <a href="#reserve" class="vermilion-bg text-[11px] uppercase tracking-widest font-semibold px-4 py-2">Reserve With Notes →</a>
+        </div>
+      </div>
+
+      <p class="text-center text-[11px] text-stone-500 mt-8">Made fresh, inspired by the season. All prices in USD.</p>
+    </div>
+  </section>
+
+  <!-- 6. EXPERIENCES: "More ways to gather." (Dark Charcoal) -->
+  <section class="sumi-dark py-20 px-6 border-t border-stone-800/50">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <span class="text-[10px] uppercase tracking-[0.26em] vermilion-text font-semibold">Experiences</span>
+        <h2 class="font-serif-display text-4xl md:text-5xl font-medium text-[#f2e7d5] mt-2">More ways to gather.</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Experience 1 -->
+        <div class="group">
+          <div class="h-52 rounded-xl bg-gradient-to-br from-[#2b241d] to-[#191613] border border-stone-800 p-6 flex flex-col justify-between mb-4 group-hover:border-[#d9421e]/60 transition">
+            <span class="text-3xl">🔪</span>
+            <span class="font-serif-display text-xl text-[#f2e7d5]/80 italic">Hinoki Counter • 8 Seats</span>
+          </div>
+          <p class="text-[10px] uppercase tracking-[0.2em] vermilion-text font-semibold mb-1">Thu–Sat · 8 Seats · $95 Per Guest</p>
+          <h3 class="font-serif-display text-2xl font-medium text-white mb-2">Chef's Omakase Counter</h3>
+          <p class="text-xs text-stone-400 leading-relaxed mb-3">
+            A seasonal tasting menu served piece by piece at the counter, guided by the chef and the day's best catch.
+          </p>
+          <button onclick="bookExperience('Chef\'s Omakase Counter ($95/guest)')" class="text-[11px] uppercase tracking-widest text-[#f2e7d5] hover:text-[#d9421e] transition">Select Omakase →</button>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="group">
+          <div class="h-52 rounded-xl bg-gradient-to-br from-[#2b241d] to-[#191613] border border-stone-800 p-6 flex flex-col justify-between mb-4 group-hover:border-[#d9421e]/60 transition">
+            <span class="text-3xl">🏮</span>
+            <span class="font-serif-display text-xl text-[#f2e7d5]/80 italic">Lantern-Lit Tatami</span>
+          </div>
+          <p class="text-[10px] uppercase tracking-[0.2em] vermilion-text font-semibold mb-1">Tatami Room · 10–20 Guests</p>
+          <h3 class="font-serif-display text-2xl font-medium text-white mb-2">Private Dining</h3>
+          <p class="text-xs text-stone-400 leading-relaxed mb-3">
+            A lantern-lit room for birthdays, celebrations, and company dinners, with set menus shaped around your evening.
+          </p>
+          <button onclick="bookExperience('Private Dining (Tatami Room, 10–20 Guests)')" class="text-[11px] uppercase tracking-widest text-[#f2e7d5] hover:text-[#d9421e] transition">Enquire Private Room →</button>
+        </div>
+
+        <!-- Experience 3 -->
+        <div class="group">
+          <div class="h-52 rounded-xl bg-gradient-to-br from-[#2b241d] to-[#191613] border border-stone-800 p-6 flex flex-col justify-between mb-4 group-hover:border-[#d9421e]/60 transition">
+            <span class="text-3xl">🍶</span>
+            <span class="font-serif-display text-xl text-[#f2e7d5]/80 italic">Golden Hour Izakaya</span>
+          </div>
+          <p class="text-[10px] uppercase tracking-[0.2em] vermilion-text font-semibold mb-1">Tue–Fri · 5–6:30 PM</p>
+          <h3 class="font-serif-display text-2xl font-medium text-white mb-2">Sake &amp; Small Plates Hour</h3>
+          <p class="text-xs text-stone-400 leading-relaxed mb-3">
+            A rotating sake flight, half-price gyoza, and small plates from the robata grill — the easiest way to start the night.
+          </p>
+          <button onclick="bookExperience('Sake & Small Plates Hour (Tue–Fri 5–6:30 PM)')" class="text-[11px] uppercase tracking-widest text-[#f2e7d5] hover:text-[#d9421e] transition">Reserve Happy Hour →</button>
+        </div>
+      </div>
+
+      <div class="text-center mt-10">
+        <a href="#reserve" class="inline-block vermilion-bg hover:opacity-90 text-[11px] uppercase tracking-[0.2em] font-semibold px-7 py-3 transition">
+          Enquire
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Transition: Dark Charcoal to Cream Reservation Band -->
+  <div class="sumi-dark">
+    <svg viewBox="0 0 1440 80" class="w-full block -mb-1" preserveAspectRatio="none">
+      <path fill="#f2e7d5" d="M0,42 C240,75 480,15 720,48 C960,80 1200,20 1440,45 L1440,80 L0,80 Z"></path>
+    </svg>
+  </div>
+
+  <!-- 7. RESERVATIONS: "Dine With Us" (Washi Paper) -->
+  <section id="reserve" class="washi-paper py-20 px-6">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-12 gap-12 items-center">
+      <div class="md:col-span-5">
+        <span class="text-[10px] uppercase tracking-[0.26em] vermilion-text font-semibold">Reservations</span>
+        <h2 class="font-serif-display text-4xl sm:text-5xl font-medium text-[#1b1917] mt-2 mb-4">Dine With Us</h2>
+        <p class="text-xs uppercase tracking-[0.18em] text-stone-700 leading-relaxed mb-6">
+          Join us for an unforgettable dining experience. Reserve your table today.
+        </p>
+        <div class="text-xs text-stone-700 space-y-1">
+          <p class="font-semibold text-[#1b1917]">18 Lantern Lane, San Francisco, CA 94103</p>
+          <p><a href="tel:4155550148" class="hover:underline">(415) 555-0148</a> • hello@matsuri.example</p>
+        </div>
+      </div>
+
+      <!-- Reservation Form (Web3Forms ready) -->
+      <div class="md:col-span-7 bg-[#fcf8f0] border border-[#d6c4a6] rounded-2xl p-7 shadow-lg">
+        <form action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY_HERE">
+          <input type="hidden" name="subject" value="New Matsuri Table Reservation">
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <input type="text" name="name" placeholder="Full Name" required class="w-full px-4 py-3 rounded-lg bg-[#f2e7d5]/70 border border-[#d6c4a6] text-[#1b1917] text-sm outline-none focus:border-[#d9421e]">
+            <input type="email" name="email" placeholder="Email Address" required class="w-full px-4 py-3 rounded-lg bg-[#f2e7d5]/70 border border-[#d6c4a6] text-[#1b1917] text-sm outline-none focus:border-[#d9421e]">
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <select id="res-experience" name="experience" class="w-full px-4 py-3 rounded-lg bg-[#f2e7d5]/70 border border-[#d6c4a6] text-[#1b1917] text-sm outline-none focus:border-[#d9421e]">
+              <option value="Regular Dining">Regular Dining</option>
+              <option value="Chef's Omakase Counter ($95/guest)">Chef's Omakase Counter ($95/guest)</option>
+              <option value="Private Dining (Tatami Room, 10–20 Guests)">Private Dining (Tatami Room, 10–20 Guests)</option>
+              <option value="Sake & Small Plates Hour (Tue–Fri 5–6:30 PM)">Sake &amp; Small Plates Hour (Tue–Fri 5–6:30 PM)</option>
+            </select>
+            <input type="text" name="datetime" placeholder="Date, Time &amp; Party Size" required class="w-full px-4 py-3 rounded-lg bg-[#f2e7d5]/70 border border-[#d6c4a6] text-[#1b1917] text-sm outline-none focus:border-[#d9421e]">
+          </div>
+          <textarea id="res-notes" name="message" rows="3" placeholder="Special requests, allergies, or saved dishes..." class="w-full px-4 py-3 rounded-lg bg-[#f2e7d5]/70 border border-[#d6c4a6] text-[#1b1917] text-sm outline-none focus:border-[#d9421e]"></textarea>
+          <button type="submit" class="w-full vermilion-bg hover:opacity-90 text-[11px] uppercase tracking-[0.2em] font-semibold py-4 transition">
+            Reserve a Table
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mountain Divider into Footer -->
+  <div class="washi-paper">
+    <svg viewBox="0 0 1440 70" class="w-full block -mb-1" preserveAspectRatio="none">
+      <path fill="#131210" d="M0,55 L320,20 L650,50 L980,15 L1280,45 L1440,25 L1440,70 L0,70 Z"></path>
+    </svg>
+  </div>
+
+  <!-- 8. FOOTER -->
+  <footer id="footer" class="sumi-dark pt-14 pb-10 px-6 border-t border-stone-900">
+    <div class="max-w-6xl mx-auto grid sm:grid-cols-2 md:grid-cols-4 gap-10 pb-12 border-b border-stone-800/80 text-xs">
+      <div>
+        <div class="flex items-center gap-1.5 mb-2">
+          <span class="font-serif-display text-2xl font-bold text-[#f2e7d5]">MATSURI</span>
+          <span class="vermilion-bg text-[11px] font-bold px-1.5 py-0.5 rounded-sm">祭</span>
+        </div>
+        <p class="text-stone-400 leading-relaxed">Modern Japanese cuisine.<br>Made for good company.</p>
+      </div>
+
+      <div>
+        <p class="text-[10px] uppercase tracking-[0.22em] vermilion-text font-semibold mb-3">Explore</p>
+        <ul class="space-y-2 text-stone-400">
+          <li><a href="#menu" class="hover:text-white">Our Menu</a></li>
+          <li><a href="#story" class="hover:text-white">Our Story</a></li>
+          <li><a href="#reserve" class="hover:text-white">Reservations</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="text-[10px] uppercase tracking-[0.22em] vermilion-text font-semibold mb-3">Find Us</p>
+        <ul class="space-y-2 text-stone-400">
+          <li>
+            <a href="https://www.google.com/maps/search/?api=1&query=18+Lantern+Lane+San+Francisco+CA+94103" target="_blank" rel="noopener noreferrer" class="hover:text-white">
+              18 Lantern Lane<br>San Francisco, CA 94103
+            </a>
+          </li>
+          <li><a href="tel:4155550148" class="hover:text-white">(415) 555-0148</a></li>
+          <li>hello@matsuri.example</li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="text-[10px] uppercase tracking-[0.22em] vermilion-text font-semibold mb-3">Opening Hours</p>
+        <ul class="space-y-1.5 text-stone-400">
+          <li class="flex justify-between max-w-[180px]"><span>Tue–Thu</span><span>5–10 pm</span></li>
+          <li class="flex justify-between max-w-[180px]"><span>Fri–Sat</span><span>5–11 pm</span></li>
+          <li class="flex justify-between max-w-[180px]"><span>Sunday</span><span>5–9 pm</span></li>
+          <li class="flex justify-between max-w-[180px]"><span>Monday</span><span>Closed</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="text-center text-[11px] text-stone-500 mt-8">© 2026 Matsuri Japanese Kitchen • San Francisco, CA</p>
+  </footer>
+
+  <!-- Interactive Scripts -->
+  <script>
+    const menus = {
+      small: {
+        subtitle: 'A few good things to begin with.',
+        items: [
+          { name: 'Sea Salt Edamame', price: '$7', desc: 'Warm soybeans, flaky sea salt, and a squeeze of lemon.' },
+          { name: 'Crispy Gyoza', price: '$10', desc: 'Pan-seared pork dumplings with ginger, chives, and ponzu.' },
+          { name: 'Chicken Karaage', price: '$13', desc: 'Ginger-marinated chicken, crisp-fried with yuzu mayo.' },
+          { name: 'Miso Eggplant', price: '$12', desc: 'Roasted eggplant with sweet miso glaze, sesame, and scallions.' },
+          { name: 'Blistered Shishito Peppers', price: '$9', desc: 'Charred peppers with citrus salt and a drizzle of sesame oil.' },
+          { name: 'Agedashi Tofu', price: '$11', desc: 'Crisp tofu in warm dashi broth with daikon and scallions.' }
+        ]
+      },
+      sushi: {
+        subtitle: 'Daily fish selection & crisp handrolls.',
+        items: [
+          { name: 'Matsuri Sushi Selection', price: '$28', desc: 'Chef’s seasonal nigiri and maki featuring the freshest catch of the day.' },
+          { name: 'Hamachi Yuzu Crudo', price: '$21', desc: 'Yellowtail sashimi, white ponzu, crispy shallots, and finger lime.' },
+          { name: 'Spicy Toro Handroll', price: '$14', desc: 'Chopped fatty tuna, scallion, and toasted Ariake nori.' },
+          { name: 'Salmon Aburi Nigiri', price: '$16', desc: 'Flame-torched king salmon, miso aioli, and micro shiso.' },
+          { name: 'Hokkaido Scallop Crudo', price: '$22', desc: 'Sweet sea scallop with kosho citrus dressing and sea salt.' },
+          { name: 'Dragon Roll', price: '$19', desc: 'Shrimp tempura, cucumber, avocado, and unagi tare glaze.' }
+        ]
+      },
+      ramen: {
+        subtitle: 'Slow-simmered broths & house noodles.',
+        items: [
+          { name: 'Tonkotsu Ramen', price: '$18', desc: 'Rich slow-simmered pork broth, chashu, ajitama egg, and black garlic oil.' },
+          { name: 'Yuzu Shio Ramen', price: '$19', desc: 'Clear dashi-chicken broth, fresh yuzu zest, charred pork belly, and menma.' },
+          { name: 'Spicy Miso TanTan', price: '$20', desc: 'Toasted sesame miso broth, chili rayu, ground pork, and bok choy.' },
+          { name: 'Wild Mushroom Shoyu', price: '$18', desc: 'Vegan kombu-shiitake broth, crispy tofu, and charred scallions.' }
+        ]
+      },
+      robata: {
+        subtitle: 'Skewered over white binchotan charcoal.',
+        items: [
+          { name: 'Robata Grill Platter', price: '$26', desc: 'Assorted charcoal skewers of chicken, beef, and seasonal vegetables.' },
+          { name: 'Negima Chicken Thigh', price: '$11', desc: 'Jigoku tare-glazed chicken thigh and charred negi scallion.' },
+          { name: 'A5 Wagyu Kushiyaki', price: '$28', desc: 'Seared Miyazaki ribeye skewer with grated wasabi and flaky salt.' },
+          { name: 'Tsukune & Egg Yolk', price: '$12', desc: 'Savory minced chicken skewer served with cured egg yolk dip.' }
+        ]
+      },
+      drinks: {
+        subtitle: 'Small-batch sake, yuzu & sweet finishes.',
+        items: [
+          { name: 'Yuzu Highball', price: '$14', desc: 'Japanese whisky, fresh yuzu juice, and crisp soda over hand-cut ice.' },
+          { name: 'Junmai Daiginjo Flight', price: '$22', desc: 'Three curated chilled sakes from Kyoto, Niigata, and Yamagata.' },
+          { name: 'Matcha Tiramisu', price: '$12', desc: 'Uji matcha mascarpone layered with espresso-soaked sponge.' },
+          { name: 'Black Sesame Soft Serve', price: '$9', desc: 'Roasted sesame cream topped with kinako crumble.' }
+        ]
+      }
+    };
+
+    const quotes = [
+      { text: '“The kind of place where one more plate turns into one more hour. Beautiful food, warm hospitality, and a little magic in every detail.”', author: 'Hana S.' },
+      { text: '“The binchotan skewers and tonkotsu ramen taste straight out of Tokyo. Sitting at the hinoki counter is our favorite Friday night in SF.”', author: 'Marcus T.' },
+      { text: '“Booked the lantern-lit tatami room for a birthday dinner—every course came out hot, thoughtful, and unforgettable.”', author: 'Elena R.' }
+    ];
+
+    let savedDishes = [];
+
+    function switchMenu(cat, btn) {
+      document.querySelectorAll('.m-tab').forEach(b => {
+        b.className = 'm-tab px-4 py-2 text-[10px] uppercase tracking-[0.18em] font-semibold border border-stone-700 text-stone-300 hover:border-[#d9421e] transition';
+      });
+      btn.className = 'm-tab px-4 py-2 text-[10px] uppercase tracking-[0.18em] font-semibold bg-[#f2e7d5] text-[#131210] transition';
+
+      const data = menus[cat];
+      document.getElementById('menu-subtitle').textContent = data.subtitle;
+      document.getElementById('menu-grid').innerHTML = data.items.map(item => `
+        <div class="border-b border-stone-800/80 pb-4 flex justify-between items-start gap-4 group">
+          <div>
+            <div class="flex items-center gap-2">
+              <h3 class="font-serif-display text-xl font-medium text-[#f2e7d5]">${item.name}</h3>
+              <button onclick="saveDish('${item.name.replace(/'/g, "\\'")} (${item.price})')" class="text-[10px] uppercase tracking-wider text-stone-500 hover:text-[#d9421e] transition">+ Save</button>
+            </div>
+            <p class="text-xs text-stone-400 mt-1">${item.desc}</p>
+          </div>
+          <span class="vermilion-text font-semibold text-sm shrink-0">${item.price}</span>
+        </div>
+      `).join('');
+    }
+
+    function showQuote(idx) {
+      document.getElementById('quote-text').textContent = quotes[idx].text;
+      document.getElementById('quote-author').textContent = quotes[idx].author;
+      document.querySelectorAll('.q-dot').forEach((d, i) => {
+        d.className = i === idx
+          ? 'q-dot w-2.5 h-2.5 rounded-full bg-[#d9421e] transition'
+          : 'q-dot w-2.5 h-2.5 rounded-full bg-stone-400 hover:bg-stone-600 transition';
+      });
+    }
+
+    function saveDish(label) {
+      if (!savedDishes.includes(label)) savedDishes.push(label);
+      document.getElementById('tasting-bar').classList.remove('hidden');
+      document.getElementById('tasting-list-text').textContent = savedDishes.join(' • ');
+      document.getElementById('res-notes').value = 'Interested in trying: ' + savedDishes.join(', ');
+    }
+
+    function clearTasting() {
+      savedDishes = [];
+      document.getElementById('tasting-bar').classList.add('hidden');
+      document.getElementById('res-notes').value = '';
+    }
+
+    function bookExperience(exp) {
+      document.getElementById('res-experience').value = exp;
+      document.getElementById('reserve').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Initialize Small Plates on load
+    switchMenu('small', document.querySelector('.m-tab'));
+  </script>
+</body>
+</html>
