@@ -77,10 +77,9 @@
         </div>
       </div>
 
-      <!-- Hero Art: Vermilion Sun + Paper-Cut Fuji & Lantern Pavilion -->
+      <!-- Hero Art: Vermilion Sun -->
       <div class="md:col-span-6 relative mt-10 md:mt-0 flex justify-center items-center min-h-[260px]">
         <div class="w-56 h-56 sm:w-64 sm:h-64 rounded-full sun-glow relative flex items-center justify-center">
-          <!-- Subtle cloud accents -->
           <div class="absolute -left-12 top-16 bg-[#f2e7d5]/90 h-5 w-24 rounded-full blur-[0.5px]"></div>
           <div class="absolute -right-10 top-10 bg-[#f2e7d5]/85 h-4 w-20 rounded-full blur-[0.5px]"></div>
           <span class="font-serif-display text-7xl text-[#131210]/15 select-none">祭</span>
@@ -109,7 +108,7 @@
         </p>
       </div>
 
-      <!-- Cloud-Framed Interior Card (Swap with real photo via images/interior.jpg) -->
+      <!-- Cloud-Framed Interior Card -->
       <div class="md:col-span-6">
         <div class="relative bg-[#e6d7be] border border-[#d6c4a6] rounded-[48px] p-8 shadow-inner overflow-hidden">
           <div class="absolute -top-6 -right-6 w-28 h-28 rounded-full bg-[#d9421e]/20"></div>
@@ -149,7 +148,6 @@
       </div>
 
       <div class="grid md:grid-cols-3 gap-6">
-        <!-- Favorite 1 -->
         <div class="washi-paper rounded-2xl p-6 flex flex-col justify-between shadow-xl border border-[#d6c4a6]">
           <div>
             <div class="h-36 flex items-center justify-center relative mb-4">
@@ -170,7 +168,6 @@
           </button>
         </div>
 
-        <!-- Favorite 2 -->
         <div class="washi-paper rounded-2xl p-6 flex flex-col justify-between shadow-xl border border-[#d6c4a6]">
           <div>
             <div class="h-36 flex items-center justify-center relative mb-4">
@@ -191,7 +188,6 @@
           </button>
         </div>
 
-        <!-- Favorite 3 -->
         <div class="washi-paper rounded-2xl p-6 flex flex-col justify-between shadow-xl border border-[#d6c4a6]">
           <div>
             <div class="h-36 flex items-center justify-center relative mb-4">
@@ -241,7 +237,6 @@
       </blockquote>
       <p id="quote-author" class="text-[11px] uppercase tracking-[0.24em] text-stone-600 font-semibold mb-6">Hana S.</p>
 
-      <!-- Interactive Carousel Dots -->
       <div class="flex justify-center gap-2.5">
         <button onclick="showQuote(0)" class="q-dot w-2.5 h-2.5 rounded-full bg-[#d9421e] transition"></button>
         <button onclick="showQuote(1)" class="q-dot w-2.5 h-2.5 rounded-full bg-stone-400 hover:bg-stone-600 transition"></button>
@@ -257,11 +252,10 @@
     </svg>
   </div>
 
-  <!-- 5. EXPLORE THE MENU: "A taste of Matsuri." (Dark Charcoal + Vermilion Sun) -->
+  <!-- 5. EXPLORE THE MENU: "A taste of Matsuri." -->
   <section id="menu" class="sumi-dark py-20 px-6">
     <div class="max-w-4xl mx-auto">
 
-      <!-- Heading with Vermilion Sun Behind -->
       <div class="text-center relative py-10 mb-8">
         <div class="w-36 h-36 rounded-full sun-glow mx-auto absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 opacity-90"></div>
         <div class="relative z-10">
@@ -270,7 +264,6 @@
         </div>
       </div>
 
-      <!-- 5 Interactive Menu Tabs -->
       <div class="flex flex-wrap justify-center gap-2 mb-6" id="menu-tabs">
         <button onclick="switchMenu('small', this)" class="m-tab px-4 py-2 text-[10px] uppercase tracking-[0.18em] font-semibold bg-[#f2e7d5] text-[#131210] transition">Small Plates</button>
         <button onclick="switchMenu('sushi', this)" class="m-tab px-4 py-2 text-[10px] uppercase tracking-[0.18em] font-semibold border border-stone-700 text-stone-300 hover:border-[#d9421e] transition">Sushi &amp; Sashimi</button>
@@ -281,12 +274,8 @@
 
       <p id="menu-subtitle" class="text-center font-serif-display italic text-stone-400 text-base mb-8">A few good things to begin with.</p>
 
-      <!-- 2-Column Menu Grid -->
-      <div id="menu-grid" class="grid md:grid-cols-2 gap-x-12 gap-y-6">
-        <!-- Populated by JS -->
-      </div>
+      <div id="menu-grid" class="grid md:grid-cols-2 gap-x-12 gap-y-6"></div>
 
-      <!-- Live Tasting Shortlist Bar (Twist!) -->
       <div id="tasting-bar" class="hidden mt-10 p-5 rounded-2xl bg-[#1c1a17] border border-[#d9421e]/50 flex flex-col sm:flex-row justify-between items-center gap-4">
         <div class="text-xs text-stone-300">
           <span class="vermilion-text font-bold uppercase tracking-wider mr-2">Saved for Your Visit:</span>
@@ -302,7 +291,7 @@
     </div>
   </section>
 
-  <!-- 6. EXPERIENCES: "More ways to gather." (Dark Charcoal) -->
+  <!-- 6. EXPERIENCES: "More ways to gather." -->
   <section class="sumi-dark py-20 px-6 border-t border-stone-800/50">
     <div class="max-w-6xl mx-auto">
       <div class="text-center mb-12">
@@ -311,7 +300,6 @@
       </div>
 
       <div class="grid md:grid-cols-3 gap-6">
-        <!-- Experience 1 -->
         <div class="group">
           <div class="h-52 rounded-xl bg-gradient-to-br from-[#2b241d] to-[#191613] border border-stone-800 p-6 flex flex-col justify-between mb-4 group-hover:border-[#d9421e]/60 transition">
             <span class="text-3xl">🔪</span>
@@ -325,7 +313,6 @@
           <button onclick="bookExperience('Chef\'s Omakase Counter ($95/guest)')" class="text-[11px] uppercase tracking-widest text-[#f2e7d5] hover:text-[#d9421e] transition">Select Omakase →</button>
         </div>
 
-        <!-- Experience 2 -->
         <div class="group">
           <div class="h-52 rounded-xl bg-gradient-to-br from-[#2b241d] to-[#191613] border border-stone-800 p-6 flex flex-col justify-between mb-4 group-hover:border-[#d9421e]/60 transition">
             <span class="text-3xl">🏮</span>
@@ -339,7 +326,6 @@
           <button onclick="bookExperience('Private Dining (Tatami Room, 10–20 Guests)')" class="text-[11px] uppercase tracking-widest text-[#f2e7d5] hover:text-[#d9421e] transition">Enquire Private Room →</button>
         </div>
 
-        <!-- Experience 3 -->
         <div class="group">
           <div class="h-52 rounded-xl bg-gradient-to-br from-[#2b241d] to-[#191613] border border-stone-800 p-6 flex flex-col justify-between mb-4 group-hover:border-[#d9421e]/60 transition">
             <span class="text-3xl">🍶</span>
@@ -380,7 +366,10 @@
         </p>
         <div class="text-xs text-stone-700 space-y-1">
           <p class="font-semibold text-[#1b1917]">18 Lantern Lane, San Francisco, CA 94103</p>
-          <p><a href="tel:4155550148" class="hover:underline">(415) 555-0148</a> • hello@matsuri.example</p>
+          <p>
+            <a href="tel:4155550148" class="hover:underline">(415) 555-0148</a> •
+            <a href="mailto:masturikitchen@gmail.com" class="hover:underline">masturikitchen@gmail.com</a>
+          </p>
         </div>
       </div>
 
@@ -448,7 +437,7 @@
             </a>
           </li>
           <li><a href="tel:4155550148" class="hover:text-white">(415) 555-0148</a></li>
-          <li>hello@matsuri.example</li>
+          <li><a href="mailto:masturikitchen@gmail.com" class="hover:text-white">masturikitchen@gmail.com</a></li>
         </ul>
       </div>
 
@@ -578,7 +567,6 @@
       document.getElementById('reserve').scrollIntoView({ behavior: 'smooth' });
     }
 
-    // Initialize Small Plates on load
     switchMenu('small', document.querySelector('.m-tab'));
   </script>
 </body>
